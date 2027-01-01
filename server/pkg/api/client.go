@@ -47,7 +47,7 @@ func WithInsecureTLS() ClientOption {
 					tr.TLSClientConfig = &tls.Config{}
 				}
 
-				tr.TLSClientConfig.InsecureSkipVerify = true
+				tr.TLSClientConfig.InsecureSkipVerify = true //nolint:gosec
 			}
 		}
 	}

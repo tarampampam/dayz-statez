@@ -9,7 +9,7 @@ class CfgMods
 {
 	class StateZ
 	{
-		type = "mod";
+		type = "servermod";
 		dir = "statez";
 		name = "StateZ - Server State Writer";
 		version = "0.1.0";
